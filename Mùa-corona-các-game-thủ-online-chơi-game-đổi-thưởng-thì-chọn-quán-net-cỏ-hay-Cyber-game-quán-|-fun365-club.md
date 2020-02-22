@@ -13,7 +13,7 @@ Với giá tiền này, những quán net cỏ thường thu hút được phầ
 2. Quán net cao cấp
 Net cao cấp hay còn gọi là những cybergame đang phát triển thành khuynh hướng của thời đại, các game thủ tha hồ chinh chiến các cái thể từ game bài đổi thưởng đến game chiến thuật, hành động...
 Mặc dù giá thành cho một giờ chơi tại những địa điểm này tương đối chat so sở hữu net cỏ, giao động từ 6.000đ đến hơn 10.000 tùy chừng độ Vip nhưng vẫn cuốn siêu đông người chơi.
-https://66.media.tumblr.com/057325ec882763aa82bf1d33923d1eb5/863d6a774c6333aa-2c/s540x810/6af54f575f41cfea7e5fa9c399aeff3c414b554b.jpg
+![](https://66.media.tumblr.com/057325ec882763aa82bf1d33923d1eb5/863d6a774c6333aa-2c/s540x810/6af54f575f41cfea7e5fa9c399aeff3c414b554b.jpg)
 Chiến game online đổi thưởng ở quán net cao cấp
 - Máy móc, trang đồ vật được đầu tư 1 bí quyết chuyên nghiệp, đảm bảo chơi được tất tật những game một bí quyết mượt mà nhất. Các game thủ tha hồ cày dù là game tiến lên miền nam.
 - Không gian đương đại, sang trọng, sạch sẽ khiến cho những game thủ chơi game 1 cách vô tư nhất.
